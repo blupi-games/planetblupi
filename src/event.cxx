@@ -1694,6 +1694,7 @@ CEvent::CEvent ()
     m_Languages.push_back (Language::es);
     m_Languages.push_back (Language::ru);
   }
+  m_Languages.push_back (Language::hu);
 
   this->m_LangStart = GetLocale ();
 
@@ -1719,6 +1720,8 @@ CEvent::CEvent ()
     m_Lang = m_Languages.begin () + 10;
   else if (this->m_LangStart == "ru" && !(g_settingsOverload & SETTING_LEGACY))
     m_Lang = m_Languages.begin () + 11;
+  else if (this->m_LangStart == "hu")
+    m_Lang = m_Languages.begin () + 12;
   else
     m_Lang = m_Languages.begin ();
 
@@ -2824,6 +2827,8 @@ CEvent::DrawButtons ()
       lang = "Español";
     else if (locale == "ru")
       lang = "Русский";
+    else if (locale == "hu")
+      lang = "Magyar";
 
     lg    = GetTextWidth (lang.c_str ());
     lg    = IsRightReading () ? -lg : lg;
@@ -4221,6 +4226,8 @@ CEvent::GetStartLanguage ()
     return Language::es;
   if (this->m_LangStart == "ru" && !(g_settingsOverload & SETTING_LEGACY))
     return Language::ru;
+  if (this->m_LangStart == "hu")
+    return Language::hu;
   return Language::en;
 }
 
@@ -4278,6 +4285,9 @@ CEvent::SetLanguage (Language lang)
     break;
   case Language::ru:
     slang = "ru";
+    break;
+  case Language::hu:
+    slang = "hu";
     break;
   }
 

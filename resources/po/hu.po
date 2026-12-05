@@ -1,0 +1,974 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2024-06-25 22:03+0200\n"
+"PO-Revision-Date: 2024-03-12 11:22+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Unknown\n"
+"Language: zxx\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n!=1;\n"
+"\n"
+"X-Loco-Source-Locale: en_GB\n"
+"X-Loco-Parser: loco_parse_po\n"
+"X-Generator: Loco https://localise.biz/\n"
+
+msgid " - FFmpeg (LGPLv2.1)"
+msgstr " - FFmpeg (LGPLv2.1)"
+
+msgid " - GNU/gettext and GNU/libiconv (GPLv3)"
+msgstr " - GNU/gettext s GNU/libiconv (GPLv3)"
+
+msgid " - SDL2, SDL2_image, SDL2_mixer and SDL2_ttf (zlib license)"
+msgstr " - SDL2, SDL2_image, SDL2_mixer s SDL2_ttf (zlib licenc)"
+
+msgid " - SDL_kitchensink (MIT)"
+msgstr " - SDL_kitchensink (MIT)"
+
+msgid " - argagg (MIT)"
+msgstr " - argagg (MIT)"
+
+msgid " - libasound (LGPLv2.1)"
+msgstr " - libasound (LGPLv2.1)"
+
+msgid " - libcurl (MIT/X derivate)"
+msgstr " - libcurl (MIT/X szrmazk)"
+
+msgid " - libogg and libvorbis (own license)"
+msgstr " - libogg s libvorbis (sajt licenc)"
+
+msgid " - libpng (own license)"
+msgstr " - libpng (sajt licenc)"
+
+msgid " - libpulse (LGPLv2.1)"
+msgstr " - libpulse (LGPLv2.1)"
+
+msgid " - libsndfile (LGPLv3)"
+msgstr " - libsndfile (LGPLv3)"
+
+msgid " - zlib (own license)"
+msgstr " - zlib (sajt licenc)"
+
+msgid "(isolated tower)"
+msgstr "(elszigetelt torony)"
+
+msgid ""
+"1: Cut down a tree \n"
+"2: Build a bridge"
+msgstr ""
+"1: Fa kivgsa\n"
+"2: Hd ksztse"
+
+msgid ""
+"1: Cut down a tree \n"
+"2: Make a boat"
+msgstr ""
+"1: Fa kivgsa\n"
+"2: Csnak ksztse"
+
+msgid ""
+"1: Cut down a tree \n"
+"2: Make a palisade"
+msgstr ""
+"1: Fa kivgsa\n"
+"2: Palnkfal ksztse"
+
+msgid ""
+"1: Extract iron\n"
+"2: Make a Jeep"
+msgstr ""
+"1: Vas kitermels\n"
+"2: Kszts Jeepet"
+
+msgid ""
+"1: Extract iron\n"
+"2: Make a bomb"
+msgstr ""
+"1: Vas kitermels\n"
+"2: Kszts bombt"
+
+msgid ""
+"1: Extract iron\n"
+"2: Make an armour"
+msgstr ""
+"1: Vas kitermels\n"
+"2: Kszts pnclt"
+
+msgid ""
+"1: Grow tomatoes\n"
+"2: Eat"
+msgstr ""
+"1: Termessz paradicsomot \n"
+"2: Egyl"
+
+msgid ""
+"1: Make a bunch\n"
+"2: Transform"
+msgstr ""
+"1: Kszts egy csokrot\n"
+"2: Alaktsd t"
+
+#, fuzzy
+msgid ""
+"1: Take\n"
+"2: Build a bridge"
+msgstr ""
+"1: Vedd\n"
+"2: Hd ksztse"
+
+#, fuzzy
+msgid ""
+"1: Take\n"
+"2: Build palisade"
+msgstr ""
+"1: Vedd\n"
+"2: Palnkfal ksztse"
+
+#, fuzzy
+msgid ""
+"1: Take\n"
+"2: Make a boat"
+msgstr ""
+"1: Vedd\n"
+"2: Csnak ksztse"
+
+msgid ""
+"1: Take\n"
+"2: Transform"
+msgstr ""
+"1: Vedd fel\n"
+"2: Alaktsd t"
+
+msgid ""
+"1|Drop Platinium on striped \n"
+"1|paving stones."
+msgstr ""
+"1|Helyezd a Platiniumot a  \n"
+"1|cskos jrlapokra."
+
+msgid ""
+"1|Drop planks on striped \n"
+"1|paving stones."
+msgstr ""
+"1|Helyezd a deszkkat a  \n"
+"1|cskos jrlapokra."
+
+msgid ""
+"1|Drop tomatoes on striped \n"
+"1|paving stones."
+msgstr ""
+"1|Helyezd a paradicsomokat a  \n"
+"1|cskos jrlapokra."
+
+msgid ""
+"1|Each Blupi in\n"
+"1|his house."
+msgstr ""
+"1|Minden Blupi a\n"
+"1|sajt hzban."
+
+msgid ""
+"1|Go on striped\n"
+"1|paving stones."
+msgstr ""
+"1|Menj a cskos\n"
+"1|jrlapokra."
+
+msgid "1|Goal :"
+msgstr "1|Cl :"
+
+msgid ""
+"1|Kill all\n"
+"1|enemies !"
+msgstr ""
+"1|Meglni minden\n"
+"1|ellensget !"
+
+msgid ""
+"1|Resist until\n"
+"1|fire extinction ..."
+msgstr ""
+"1|Tarts ki amg\n"
+"1|a tz kialszik ..."
+
+#, c-format
+msgid ""
+"1|The Blupi population must\n"
+"1|be of at least %d Blupi."
+msgstr ""
+"1|A Blupi npessg legalbb \n"
+"1|%d Blupi-bl lljon."
+
+msgid ""
+"1|The robot must reach\n"
+"1|the striped paving stones."
+msgstr ""
+"1|A robotnak el kell rnie\n"
+"1|a cskos jrlapokat."
+
+msgid "Aliasing"
+msgstr "Elmosds"
+
+msgid "All licenses are available under share/doc/planetblupi/copyright"
+msgstr "Minden licenc elrhet a kvetkez helyen share/doc/planetblupi/copyright"
+
+msgid "Already two teleporters"
+msgstr "Mr kt teleportl is van"
+
+msgid "Another mistake..."
+msgstr "jabb hiba..."
+
+msgid "Anti-aliasing"
+msgstr "lsimts"
+
+msgid "Armour"
+msgstr "Pncl"
+
+msgid "Available buttons"
+msgstr "Elrhet gombok"
+
+msgid "Bang, failed again !"
+msgstr "Bumm, megint elbuktl!"
+
+msgid "Bank"
+msgstr "Part"
+
+msgid "Blow up"
+msgstr "Robbantsd fel"
+
+msgid "Blupi"
+msgstr "Blupi"
+
+msgid "Blupi in house"
+msgstr "Blupi a hzban"
+
+msgid "Blupi on striped paving stones"
+msgstr "Blupi a cskos jrlapokon"
+
+msgid "Blupi's energy"
+msgstr "Blupi energija"
+
+msgid "Blupi's house"
+msgstr "Blupi hz"
+
+msgid "Boat"
+msgstr "Csnak"
+
+msgid "Bouncing bomb"
+msgstr "Ugrl bomba"
+
+msgid "Bridge"
+msgstr "Hd"
+
+msgid "Bridge finished"
+msgstr "Hd befejezve"
+
+msgid "Buildings"
+msgstr "pletek"
+
+msgid "Bulldozer"
+msgstr "Bulldzer"
+
+msgid "Bunch of flowers"
+msgstr "Virgcsokor"
+
+msgid "Burnt ground"
+msgstr "Legett terlet"
+
+msgid "Cancel last operation"
+msgstr "Utols mvelet visszavonsa"
+
+msgid "Carve a rock"
+msgstr "K faragsa"
+
+msgid "Carve rocks"
+msgstr "Kvek faragsa"
+
+msgid ""
+"Change the\n"
+"display mode"
+msgstr ""
+"Megjelentsi\n"
+"md vltsa"
+
+msgid ""
+"Change the\n"
+"render quality"
+msgstr ""
+"Renderelsi minsg\n"
+"vltsa"
+
+msgid ""
+"Change the\n"
+"window size"
+msgstr ""
+"Ablakmret\n"
+"vltsa"
+
+msgid ""
+"Choose the\n"
+"music format"
+msgstr ""
+"Zeneformtum\n"
+"vltsa"
+
+msgid "Construct this game"
+msgstr "Szerkeszd ezt a jtkot"
+
+msgid "Construction"
+msgstr "Szerkeszt"
+
+msgid "Construction number"
+msgstr "szerkesztsi szm"
+
+msgid "Continue this game"
+msgstr "Jtk folytatsa"
+
+msgid "Cut down a tree"
+msgstr "Fa kivgs"
+
+msgid "Cut down trees"
+msgstr "Fk kivgsa"
+
+msgid "Decorative plants"
+msgstr "Dsznvnyek"
+
+msgid "Delete figure"
+msgstr "Figura trlse"
+
+msgid "Delete fire"
+msgstr "Tz trlse"
+
+msgid "Delete item"
+msgstr "Trgy trlse"
+
+msgid "Demo"
+msgstr "Demo"
+
+msgid "Desert"
+msgstr "Sivatag"
+
+msgid "Desktop"
+msgstr "Asztali"
+
+msgid "Desktop mode"
+msgstr "Asztali md"
+
+msgid "Difficult"
+msgstr "Nehz"
+
+msgid "Disable anti-aliasing"
+msgstr "lsimts kikapcsolsa"
+
+msgid "Drink"
+msgstr "Idd"
+
+msgid "Drop"
+msgstr "Tedd le"
+
+msgid "Dynamite"
+msgstr "Dinamit"
+
+msgid "E"
+msgstr "K"
+
+msgid "Easy"
+msgstr "Knny"
+
+msgid "Eat"
+msgstr "Egyl"
+
+msgid "Eggs"
+msgstr "Tojsok"
+
+msgid "Electrocutor"
+msgstr "Elektro-bomba"
+
+msgid "Enable anti-aliasing"
+msgstr "lsimts bekapcsolsa"
+
+msgid "Ending conditions"
+msgstr "Befejezsi felttelek"
+
+msgid "Enemy barrier"
+msgstr "Ellensges akadly"
+
+msgid "Enemy buildings"
+msgstr "Ellensges pletek"
+
+msgid "Enemy construction"
+msgstr "Ellensges ptmny"
+
+msgid "Enemy ground"
+msgstr "Ellensges terlet"
+
+msgid "Enemy rocket"
+msgstr "Ellensges rakta"
+
+msgid "Excellent..."
+msgstr "Kivl..."
+
+msgid "Extract iron"
+msgstr "Vas kitermelse"
+
+msgid "Faster"
+msgstr "Gyorsabb"
+
+msgid "Finish"
+msgstr "Befejezs"
+
+msgid "Fire"
+msgstr "Tz"
+
+msgid "Fire out"
+msgstr "Tz kialudt"
+
+msgid "Flag"
+msgstr "Zszl"
+
+msgid "Flowers"
+msgstr "Virgok"
+
+msgid "Forest"
+msgstr "Erd"
+
+msgid "Forest under snow"
+msgstr "H bortotta erd"
+
+msgid "Fullscreen"
+msgstr "Teljes kperny"
+
+msgid "Game paused"
+msgstr "Jtk sznetel"
+
+msgid "Garden shed"
+msgstr "Kertszhz"
+
+msgid ""
+"Global game\n"
+"speed"
+msgstr ""
+"Globlis jtk\n"
+"sebessg"
+
+msgid "Global settings"
+msgstr "ltalnos belltsok"
+
+msgid "Go"
+msgstr "Menj"
+
+msgid "Grow tomatoes"
+msgstr "Termessz paradicsomot"
+
+msgid "Help"
+msgstr "Segtsg"
+
+msgid "Help number"
+msgstr "Segtsg szm"
+
+msgid "Helper robot"
+msgstr "Segt robot"
+
+msgid "Ice"
+msgstr "Jg"
+
+msgid "Impossible"
+msgstr "Lehetetlen"
+
+#, c-format
+msgid "Impossible to win if less than %d Blupi"
+msgstr "Lehetetlen gyzni ha kevesebb, mint %d Blupi"
+
+msgid "Inadequate ground"
+msgstr "Nem megfelel terlet"
+
+msgid "Increase volume"
+msgstr "Hanger nvelse"
+
+msgid "Increase window size"
+msgstr "Ablakmret nvelse"
+
+msgid "Incubator"
+msgstr "Inkubtor"
+
+msgid "Incubator or teleporter"
+msgstr "Inkubtor vagy teleportl"
+
+msgid "Inflammable ground"
+msgstr "Gylkony terlet"
+
+msgid "Insert CD-Rom Planet Blupi and wait a few seconds..."
+msgstr "Helyezd be a Planet Blupi lemezt s vrj pr msodpercet..."
+
+msgid ""
+"Interface language\n"
+"and sounds"
+msgstr ""
+"Fellet nyelve\n"
+"s hangok"
+
+msgid "Interrupt"
+msgstr "Megszakts"
+
+msgid "Iron"
+msgstr "Vas"
+
+msgid "Items"
+msgstr "Trgyak"
+
+msgid "Jeep"
+msgstr "Jeep"
+
+msgid "Laboratory"
+msgstr "Laboratrium"
+
+msgid "Last construction resolved !"
+msgstr "Utols pts megoldva!"
+
+msgid "Leave Jeep"
+msgstr "Jeep elhagysa"
+
+msgid "Legacy"
+msgstr "Legacy"
+
+msgid "Legacy mode (640x480)"
+msgstr "Legacy md (640x480)"
+
+#, c-format
+msgid "Lost if less than %d Blupi"
+msgstr "Veszts ha kevesebb, mint %d Blupi"
+
+msgid "Make a Jeep"
+msgstr "Kszts Jeepet"
+
+msgid "Make a helper robot"
+msgstr "Kszts segt robotot"
+
+msgid "Make a time bomb"
+msgstr "Kszts idztett bombt"
+
+msgid "Make armour"
+msgstr "Kszts pnclt"
+
+msgid "Make bunch of flowers"
+msgstr "Virgcsokor ksztse"
+
+msgid "Make bunches of flowers"
+msgstr "Virgcsokrok ksztse"
+
+msgid "Master robot"
+msgstr "Mester robot"
+
+msgid "Medical potion"
+msgstr "Gygyital"
+
+msgid "Midi"
+msgstr "Midi"
+
+msgid "Mine"
+msgstr "Bnya"
+
+msgid "Miscellaneous ground"
+msgstr "Egyb terlet"
+
+msgid "Mission number"
+msgstr "Kldets szm"
+
+msgid "Mission over..."
+msgstr "Kldets vge..."
+
+msgid "Missions"
+msgstr "Kldetsek"
+
+msgid ""
+"Music\n"
+"volume"
+msgstr ""
+"Zene\n"
+"hangereje"
+
+msgid "Music choice"
+msgstr "Zene vlaszts"
+
+msgid "Music number 1"
+msgstr "Zene 1"
+
+msgid "Music number 10"
+msgstr "Zene 10"
+
+msgid "Music number 2"
+msgstr "Zene 2"
+
+msgid "Music number 3"
+msgstr "Zene 3"
+
+msgid "Music number 4"
+msgstr "Zene 4"
+
+msgid "Music number 5"
+msgstr "Zene 5"
+
+msgid "Music number 6"
+msgstr "Zene 6"
+
+msgid "Music number 7"
+msgstr "Zene 7"
+
+msgid "Music number 8"
+msgstr "Zene 8"
+
+msgid "Music number 9"
+msgstr "Zene 9"
+
+msgid "N"
+msgstr ""
+
+#, c-format
+msgid "New version available for download on www.blupi.org (v%s)"
+msgstr "j verzi rhet el letltsre: www.blupi.org (v%s)"
+
+msgid "Next game"
+msgstr "Kvetkez jtk"
+
+msgid "Next language"
+msgstr "Kvetkez nyelv"
+
+msgid "Next page"
+msgstr "Kvetkez oldal"
+
+msgid "No"
+msgstr "Nem"
+
+msgid "No more enemies"
+msgstr "Nincs tbb ellensg"
+
+msgid "No music"
+msgstr "Nincs zene"
+
+msgid "No video"
+msgstr "Nincs vide"
+
+msgid "No, not that way !"
+msgstr "Nem, nem gy!"
+
+msgid "No, wrong way ..."
+msgstr "Nem, rossz irny..."
+
+msgid "None"
+msgstr "Egyik sem"
+
+msgid "Normal ground"
+msgstr "Norml terlet"
+
+msgid "Not available"
+msgstr "Nem elrhet"
+
+msgid "Not enough energy"
+msgstr "Nincs elg energia"
+
+msgid "Now go on mission."
+msgstr "Most menj kldetsre"
+
+msgid "Occupied ground"
+msgstr "Foglalt terlet"
+
+msgid "Ogg"
+msgstr "Ogg"
+
+msgid "Open another game"
+msgstr "Msik jtk megnyitsa"
+
+msgid "Opposite bank no good"
+msgstr "Szemkzti part nem megfelel"
+
+msgid "Palisade"
+msgstr "Palnkfal"
+
+msgid "Paving stones"
+msgstr "Jrlap"
+
+msgid "Planet Blupi"
+msgstr "Planet Blupi"
+
+msgid "Planet Blupi -- stop"
+msgstr "Planet Blupi -- stop"
+
+msgid "Planks"
+msgstr "Deszkk"
+
+msgid "Planks on striped paving stones"
+msgstr "Deszkk a cskos jrlapokon"
+
+msgid "Platinium"
+msgstr "Platinium"
+
+msgid "Platinium on striped paving stones"
+msgstr "Platinium a cskos jrlapokon"
+
+msgid "Play this game"
+msgstr "Jtssz ezzel a jtkkal"
+
+msgid "Poison"
+msgstr "Mreg"
+
+msgid "Prairie"
+msgstr "Prri"
+
+msgid "Previous game"
+msgstr "Elz jtk"
+
+msgid "Previous language"
+msgstr "Elz nyelv"
+
+msgid "Previous page"
+msgstr "Elz oldal"
+
+msgid "Prospect for iron"
+msgstr "Vas keresse"
+
+msgid "Protection tower"
+msgstr "Vdtorony"
+
+msgid "Quit"
+msgstr "Kilps"
+
+msgid "Quit Planet Blupi"
+msgstr "Kilps a Planet Blupi-bl"
+
+msgid "Quit construction"
+msgstr "Kilps a szerkesztbl"
+
+msgid "Quit this game"
+msgstr "Kilps a jtkbl"
+
+msgid "REC"
+msgstr "REC"
+
+msgid "Reduce volume"
+msgstr "Hanger cskkentse"
+
+msgid "Reduce window size"
+msgstr "Ablakmret cskkentse"
+
+msgid "Repeat"
+msgstr "Ismteld"
+
+msgid "Restart this game"
+msgstr "Jtk jraindtsa"
+
+msgid "Robot on striped paving stones"
+msgstr "Robot a cskos jrlapokon"
+
+msgid "Rocks"
+msgstr "Sziklk"
+
+msgid "S"
+msgstr "D"
+
+msgid "Save"
+msgstr "Ments"
+
+msgid "Save this game"
+msgstr "Jtk mentse"
+
+msgid "Scenery choice"
+msgstr "Tj kivlasztsa"
+
+msgid ""
+"Scroll speed\n"
+"with mouse"
+msgstr ""
+"Grgetsi\n"
+"sebessg"
+
+msgid ""
+"Select the\n"
+"window mode"
+msgstr ""
+"Ablakos md\n"
+"vlasztsa"
+
+msgid "Settings"
+msgstr "Belltsok"
+
+msgid "Show videos"
+msgstr "Videk mutatsa"
+
+msgid "Sick Blupi"
+msgstr "Beteg Blupi"
+
+msgid "Skill level"
+msgstr "Kpzettsgi szint"
+
+msgid "Slower"
+msgstr "Lassabb"
+
+msgid ""
+"Sound effect\n"
+"volume"
+msgstr ""
+"Effektek\n"
+"hangereje"
+
+msgid "Special pavings"
+msgstr "Specilis jrlapok"
+
+msgid "Spider"
+msgstr "Pk"
+
+msgid "Starting fire"
+msgstr "Tz indtsa"
+
+msgid "Sterile ground"
+msgstr "Steril terlet"
+
+msgid "Sticky trap"
+msgstr "Ragads csapda"
+
+msgid "Stones"
+msgstr "Kvek"
+
+msgid "Stop"
+msgstr "llj"
+
+msgid "Striped paving stones"
+msgstr "Cskos jrlap"
+
+msgid "Take"
+msgstr "Vedd fel"
+
+msgid "Teleporter"
+msgstr "Teleportl"
+
+msgid ""
+"This game is an original creation of Epsitec SA, CH-1400 Yverdon-les-Bains"
+msgstr "Ez a jtk az Epsitec SA, CH-1400 Yverdon-les-Bains eredeti alkotsa"
+
+msgid "This game uses statically linked free and open-source libraries:"
+msgstr "Ez a jtk statikusan linkelt szabad s nylt forrskd knyvtrakat hasznl:"
+
+msgid "Time bomb"
+msgstr "Idztett bomba"
+
+msgid "Tired Blupi"
+msgstr "Fradt Blupi"
+
+msgid "Tomatoes"
+msgstr "Paradicsomok"
+
+msgid "Tomatoes on striped paving stones"
+msgstr "Paradicsomok a cskos jrlapokon"
+
+msgid "Too close to water"
+msgstr "Tl kzel a vzhez"
+
+msgid "Training"
+msgstr "Gyakorls"
+
+msgid "Training number"
+msgstr "Gyakorlat szm"
+
+msgid "Transform"
+msgstr "Alaktsd t"
+
+msgid "Transport"
+msgstr "Kzlekeds"
+
+msgid "Trapped enemy"
+msgstr "Csapdba esett ellensg"
+
+msgid "Tree"
+msgstr "Fa"
+
+msgid "Tree trunks"
+msgstr "Fatrzsek"
+
+msgid "Use Midi music (original)"
+msgstr "Midi zene hasznlata (eredeti)"
+
+msgid "Use Ogg music"
+msgstr "Ogg zene hasznlata"
+
+msgid "Version"
+msgstr "Verzi"
+
+msgid "Very good, success on all missions !"
+msgstr "Nagyon j, minden kldetsben siker!"
+
+msgid "Very good."
+msgstr "Nagyon j."
+
+msgid ""
+"Video\n"
+"sequences"
+msgstr "Videsorozatok"
+
+msgid "Virus"
+msgstr "Vrus"
+
+msgid "W"
+msgstr "Ny"
+
+msgid "Wall"
+msgstr "Fal"
+
+msgid "Wall or palisade"
+msgstr "Fal vagy palnkfal"
+
+msgid "Water"
+msgstr "Vz"
+
+msgid "We hope you have had as much fun playing the game as we had making it !"
+msgstr ""
+"Remljk, hogy ugyanolyan jl rezted magadat a jtkban, mint mi a ksztsben!"
+
+msgid "Weapons"
+msgstr "Fegyverek"
+
+msgid "Well done !"
+msgstr "Szp munka!"
+
+msgid "Windowed"
+msgstr "Ablakos"
+
+msgid "Work done"
+msgstr "Feladat ksz"
+
+msgid "Workshop"
+msgstr "Mhely"
+
+msgid "Yes"
+msgstr "Igen"
+
+msgid "Yes, great ..."
+msgstr "Igen, nagyszer..."
+
+msgid "You have failed, try again..."
+msgstr "Nem sikerlt, prbld jra..."
+
+msgid "You have played Planet Blupi."
+msgstr "A Planet Blupi-val jtszottl"
+
+#, c-format
+msgid "construction %d, time %d"
+msgstr "szerkeszt %d, id %d"
+
+msgid "en"
+msgstr "hu"
+
+msgid "free slot"
+msgstr "res hely"
+
+msgid "https://www.blupi.org           info@blupi.org"
+msgstr "https://www.blupi.org           info@blupi.org"
+
+#, c-format
+msgid "mission %d, time %d"
+msgstr "kldets %d, id %d"
+
+#, c-format
+msgid "training %d, time %d"
+msgstr "gyakorls %d, id %d"

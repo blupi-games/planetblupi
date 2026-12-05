@@ -91,6 +91,7 @@ enum class Language {
   ar    = 9,
   es    = 10,
   ru    = 11,
+  hu    = 12,
   end,
 };
 
