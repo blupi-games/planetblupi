@@ -58,6 +58,10 @@ don't forget to provide this one.
       lang = "Español";
     else if (locale == "ru")
       lang = "Русский";
+    else if (locale == "ru")
+      lang = "Русский";
+    else if (locale == "hu")
+      lang = "Magyar";
 ```
 
 ## The missions
